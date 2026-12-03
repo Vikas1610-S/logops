@@ -1,0 +1,69 @@
+[2026-10-07T14:35:00.000][DL][AM][0123-456-789][Internal123456][Session12345][BPtrigger]>>>>Response:{"errorDescription":"Unspecified error","errorReason":"Unspecified error", "Source":"AM"}
+[2026-10-07T14:35:00.000][DL][AM][0123-456-789][Internal123456][Session12345][IdentifyPassenger]>>>>Request:{"pnr":"ABCDEF","DepStationCode":"MEX"}
+[2026-10-07T18:35:00.000][DL][AX][0123-456-789][Internal123456][Session12345][BPtrigger]>>>>Response:{
+ "errors": [
+ {
+ "errorDescription": "Unidentified Error",
+ "errorReason": "Unknown error",
+ "Source": "AX"
+ },
+ {
+ "errorDescription": "Business error",
+ "errorReason": "local Segment Departed",
+ "Source": "AX"
+ }
+ ],
+ "tripInfo": {
+ "id": 0,
+ "estimatedDepartureTime": "2026-10-07T14:35:00.000"
+ }
+}
+[2026-10-07T14:35:00.000][DL][AX][0123-456-789][Internal123456][Session12345][IdentifyPassenger]>>>>Request:{"pnr":"ABCDEF","DepStationCode":"MEX"}
+[2026-10-07T14:35:00.000][DL][KE][0123-426-789][Internal34567][Session3456][updateInfo]>>>>Response:{"errorDescription":"Missing mandatory details","errorReason":"Passport Birthdate Missing", "Source":"DL"}
+[2026-10-07T14:35:00.000][DL][KE][0123-426-789][Internal34567][Session3456][updateInfo]>>>>Request:{"passport":[
+ {
+ "birthDate": "1997-06-15",
+ "gender":"male",
+ "expirationDate":"2029-06-15",
+ "issuingCountry":"MAA",
+ "issuingDate":"2026-06-15"
+ }
+]}
+[2026-10-07T14:35:00.000][DL][KE][0123-426-789][Internal56342][Session3456][IdentifyPassenger]>>>>Request:{"pnr":"GHIJKL","DepStationCode":"MEX"}
+[2026-10-07T14:35:00.000][LA][ME][0123-4126-789][Internal34567][Session7892][updateInfo]>>>>Response:{"errorDescription":"Missing mandatory details","errorReason":"Passport Birthdate Missing", "Source":"LA"}
+[2026-10-07T14:35:00.000][LA][ME][0123-4126-789][Internal34567][Session7892][updateInfo]>>>>Request:{"passport":[
+ {
+ "gender":"male",
+ "expirationDate":"2029-06-15",
+ "issuingCountry":"MAA",
+ "issuingDate":"2026-06-15"
+ }
+]}
+[2026-10-07T14:35:00.000][LA][ME][0123-4126-789][Internal56312][Session7892][IdentifyPassenger]>>>>Request:{"pnr":"GHIJKL","DepStationCode":"MEX"}
+[2026-10-07T14:35:00.000][UU][ME][0132-4126-789][Internal34567][Session7892][updateInfo]>>>>Response:{"errorDescription":"invalid data","errorReason":"Invalid Gender", "Source":"UU"}
+[2026-10-07T14:35:00.000][UU][ME][0132-4126-789][Internal34567][Session7892][updateInfo]>>>>Request:{"passport":[
+ {
+ "gender":"#####",
+ "expirationDate":"2029-06-15",
+ "issuingCountry":"MAA",
+ "issuingDate":"2026-06-15"
+ }
+]}
+[2026-10-07T14:35:00.000][UU][ME][0132-4126-789][Internal56312][Session7892][IdentifyPassenger]>>>>Request:{"pnr":"QWERTY","DepStationCode":"LAX"}
+[2026-10-07T14:35:00.000][UX][ME][0132-4126-7890][Internal3267][Session0987][selectpax]>>>>Response:{"errorDescription":"internal error","errorReason":"internal error", "Source":"Internal"}
+[2026-10-07T14:35:00.000][UX][ME][0132-4126-7890][Internal3267][Session0987][selectpax]>>>>Request:{"idCard":[
+ {
+ "expirationDate":"2029-06-15",
+ "issuingCountry":"MAA",
+ "issuingDate":"2026-06-15"
+ }
+]}
+[2026-10-07T14:35:00.000][UX][ME][0132-4126-7890][Internal02345][Session0987][IdentifyPassenger]>>>>Request:{"pnr":"QWERTS","DepStationCode":"LEX"}
+[2026-10-07T14:35:00.000][UX][ME][0132-4126-7890][Internal3267][Session0987][IdentifyPassenger]>>>>Response:{"errorDescription":"API time out","errorReason":"API time out", "Source":"Internal"}
+[2026-10-07T14:35:00.000][UX][ME][0132-4126-7890][Internal3267][Session0987][IdentifyPassenger]>>>>backendResponseTime:16000s
+[2026-10-07T14:35:00.000][UX][ME][0132-4126-7890][Internal3267][Session0987][IdentifyPassenger]>>>>hubResponseTime:50s
+[2026-10-07T14:35:00.000][UX][ME][0132-4126-7890][Internal02345][Session0987][IdentifyPassenger]>>>>Request:{"pnr":"QWERTS","DepStationCode":"LEX"}
+[2026-10-07T14:35:00.000][UX][ME][0132-4126-7890][Internal3267][Session0987][IdentifyPassenger]>>>>Response:{"errorDescription":"API time out","errorReason":"API time out", "Source":"Internal"}
+[2026-10-07T14:35:00.000][UX][ME][0132-4126-7890][Internal3267][Session0987][IdentifyPassenger]>>>>backendResponseTime:160s
+[2026-10-07T14:35:00.000][UX][ME][0132-4126-7890][Internal3267][Session0987][IdentifyPassenger]>>>>hubResponseTime:17000s
+[2026-10-07T14:35:00.000][UX][ME][0132-4126-7890][Internal02345][Session0987][IdentifyPassenger]>>>>Request:{"pnr":"QWERTS","DepStationCode":"LEX"}
